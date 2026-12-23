@@ -56,7 +56,7 @@
     <p>كل الدروس والمذكرات والأسئلة مفتوحة للقراءة والمذاكرة من غير تسجيل ولا دفع. الاشتراك هيتفتح بعد كده، وهنعلن هنا لما يبقى جاهز.</p>
   </section>
 
-  <p class="note">المتاح حاليًا: الفيزياء والكيمياء والأحياء والرياضيات في الثانوية العامة، واللغة العربية في البكالوريا. باقي المواد والصفوف تظهر «قريبًا» لحين تجهيزها.</p>
+  <p class="note">المتاح حاليًا: الفيزياء والكيمياء والأحياء والرياضيات في الثانوية العامة، واللغة العربية في بكالوريا عام، والتفسير في بكالوريا الأزهر. باقي المواد والصفوف تظهر «قريبًا» لحين تجهيزها.</p>
 </main>
 
 <script>
@@ -134,7 +134,8 @@
           {id:'2',name:'تانية ثانوي',status:'قريبًا',tracks:[]},
           {id:'3',name:'تالتة ثانوي',status:'قريبًا',tracks:[]}]},
         bac:{name:'البكالوريا',defaultGrade:'1',grades:[
-          {id:'1',name:'أولى بكالوريا',status:'قريبًا',tracks:[]},
+          {id:'1',name:'أولى بكالوريا',status:'متاح جزئيًا',tracks:[
+            {id:'tafseer',name:'التفسير',hint:'التفسير متاح، وباقي المواد قريبًا.',subjects:[S('religion','التفسير','أولى بكالوريا · أزهر',true)]}]},
           {id:'2',name:'تانية بكالوريا',status:'قريبًا',tracks:[]},
           {id:'3',name:'تالتة بكالوريا',status:'قريبًا',tracks:[]}]}
       }
@@ -142,10 +143,11 @@
   };
   var URLS={
     physics:'https://abdofouly1996.github.io/physics-sec3/physics.html',
-    chemistry:'https://abdofouly1996.github.io/chem-sec3/',
+    chemistry:'https://abdofouly1996.github.io/chem-sec3/chemistry.html',
     biology:'https://abdofouly1996.github.io/bio-sec3/',
     math:'https://abdofouly1996.github.io/math-sec3/',
-    arabic:'https://abdofouly1996.github.io/bac-ar2/'
+    arabic:'https://abdofouly1996.github.io/bac-ar2/',
+    religion:'https://abdofouly1996.github.io/azhar1/'
   };
   var state={level:'general',system:'secondary',grade:'3',track:'sci'};
   function currentSystem(){return DATA[state.level].systems[state.system];}
@@ -223,5 +225,7 @@
   render();
 })();
 </script>
+
+<footer class="site-credit"><span>تم التصميم بواسطة</span> <bdi dir="ltr">Abdulrahman El-Fouly</bdi></footer>
 </body>
 </html>

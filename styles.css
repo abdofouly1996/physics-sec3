@@ -361,3 +361,8 @@ table.units td.ltr{direction:ltr;text-align:center;font-weight:700}
 
 /* ملاحظة صغيرة جوه الأمثلة */
 .note-s{margin:.5rem 0 0;padding:.5rem .75rem;border-right:3px solid #d9a441;background:#fdf7e8;border-radius:8px;font-size:.86rem;line-height:1.75;color:#6b5525}
+
+
+/* Visible ownership credit at the true bottom of every site page */
+.site-credit{max-width:520px;margin:22px auto 0;padding:12px 16px calc(14px + env(safe-area-inset-bottom, 0px));border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:13px;font-weight:700;line-height:1.7}
+.site-credit bdi{direction:ltr;unicode-bidi:isolate}
