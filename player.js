@@ -21,7 +21,7 @@
     var p = d ? (a.currentTime / d) : 0;
     seek.value = (p*100).toFixed(2);
     cur.textContent = fmt(a.currentTime);
-    dur.textContent = d ? fmt(d) : '--:--';
+    dur.textContent = d ? fmt(Math.round(d)) : '--:--';
     var on = Math.round(p*N);
     for(var i=0;i<N;i++) els[i].className = (i<on?'on':'');
   }
