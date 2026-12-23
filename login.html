@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d3b66">
+<title>تسجيل الدخول | منهج الثانوي</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <div class="brand">
+    <span class="logo">م</span>
+    <div>
+      <strong>منهج الثانوي</strong>
+      <small>شرح مناهج مصر · 2026 / 2027</small>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="auth">
+    <h1>تسجيل الدخول</h1>
+    <p class="sub">ادخل برقم الموبايل والباسورد اللي سجلت بيهم.</p>
+
+    <form id="loginForm" novalidate>
+      <label class="fld tel">
+        <span>رقم الموبايل</span>
+        <input id="phone" type="tel" inputmode="numeric" dir="ltr" autocomplete="tel"
+               placeholder="01xxxxxxxxx" maxlength="11" aria-describedby="err">
+      </label>
+
+      <label class="fld">
+        <span>الباسورد</span>
+        <input id="pass" type="password" dir="ltr" autocomplete="current-password"
+               placeholder="••••••••" aria-describedby="err">
+      </label>
+
+      <div class="err" id="err" role="alert" hidden></div>
+
+      <button class="btn-main" id="go" type="submit">دخول</button>
+    </form>
+
+    <div class="auth-links">
+      <span class="note">التسجيل مقفول دلوقتي — الموقع مفتوح للقراءة من غير حساب.</span>
+      <a href="#" id="forgot">نسيت الباسورد</a>
+    </div>
+
+    <div class="note" id="forgotNote" hidden>
+      الباسورد مش بيتغيّر لوحده. ابعتلنا رسالة واتساب من صفحة الاشتراك واكتب رقمك، وهنعملك باسورد جديد على نفس الحساب.
+    </div>
+
+    <div class="trust">الجلسة بتفضل مفتوحة على الجهاز ده · أقصى جهازين للحساب</div>
+  </section>
+</main>
+
+<script src="config.js"></script>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var phone = $('phone'), pass = $('pass'), err = $('err'), go = $('go'), form = $('loginForm');
+
+  function showErr(msg){
+    err.innerHTML = '<span>⚠</span><span>' + msg + '</span>';
+    err.hidden = false;
+  }
+  function clearErr(){ err.hidden = true; err.innerHTML = ''; }
+
+  function digits(v){ return String(v || '').replace(/[^\d]/g, ''); }
+
+  function deviceId(){
+    var k = 'mnhaj_device', v = '';
+    try { v = localStorage.getItem(k) || ''; } catch(e){}
+    if (!v) {
+      v = 'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+      try { localStorage.setItem(k, v); } catch(e){}
+    }
+    return v;
+  }
+
+  function validPhone(p){
+    if (!p) return 'اكتب رقم الموبايل الأول.';
+    if (p.length !== 11 || p.indexOf('01') !== 0) return 'رقم الموبايل لازم يكون 11 رقم ويبدأ بـ 01.';
+    return '';
+  }
+
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    clearErr();
+    var p = digits(phone.value);
+    phone.value = p;
+
+    var pe = validPhone(p);
+    if (pe) { showErr(pe); phone.focus(); return; }
+    if (!pass.value) { showErr('اكتب الباسورد.'); pass.focus(); return; }
+
+    go.disabled = true;
+    go.textContent = 'بندخل…';
+
+    fetch(window.API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ action: 'login', phone: p, password: pass.value, deviceId: deviceId() })
+    })
+    .then(function(r){ return r.json(); })
+    .then(function(res){
+      if (res && res.ok) {
+        try {
+          localStorage.setItem('mnhaj_token', res.token || '');
+          localStorage.setItem('mnhaj_phone', p);
+          localStorage.setItem('mnhaj_active', res.active ? '1' : '0');
+        } catch(e){}
+        location.href = 'index.html';
+        return;
+      }
+      var msg = (res && res.error) ? res.error : 'الرقم أو الباسورد غلط';
+      if (msg.indexOf('الباسورد') >= 0 || msg.indexOf('الرقم') >= 0) {
+        showErr('الرقم أو الباسورد غلط. راجعهم وجرب تاني.');
+        pass.value = '';
+        pass.focus();
+      } else {
+        showErr(msg);
+      }
+    })
+    .catch(function(){
+      showErr('مش قادرين نوصل للسيرفر دلوقتي. اتأكد من النت وجرب تاني.');
+    })
+    .then(function(){
+      go.disabled = false;
+      go.textContent = 'دخول';
+    });
+  });
+
+  $('forgot').addEventListener('click', function(ev){
+    ev.preventDefault();
+    var n = $('forgotNote');
+    n.hidden = !n.hidden;
+  });
+
+  phone.addEventListener('input', function(){ clearErr(); });
+  pass.addEventListener('input', function(){ clearErr(); });
+})();
+</script>
+</body>
+</html>

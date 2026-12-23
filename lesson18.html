@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d3b66">
+<title>المعاوقة: R و L و C على التوالي | الفيزياء — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="physics.html" aria-label="رجوع">›</a>
+  <span class="ttl">الفيزياء · الثالث الثانوي</span>
+  <div class="crumbs">الفيزياء / الوحدة الأولى / <b>الدرس الثامن عشر</b></div>
+</header>
+
+<main class="container"><p class="lead">في الدروس اللي فاتت شفنا كل مكوّن لوحده: مقاومة، وملف، ومكثف. لكن الدايرة الحقيقية فيها التلاتة مع بعض. والمشكلة إن الجهد على الملف بيتقدم، والجهد على المكثف بيتأخر، والجهد على المقاومة في النص. فإزاي نجمعهم؟ الإجابة اسمها المعاوقة.</p>
+
+<h2><span class="n">1</span> إيه هي المعاوقة؟</h2>
+<p>في دوائر التيار المتردد اللي فيها مقاومات أومية وملفات حث ومكثفات، فيه ممانعة إضافية للتيار بتيجي من المفاعلة الحثية والمفاعلة السعوية، غير المقاومة الأومية العادية. المحصلة النهائية للممانعة دي اسمها <b>المعاوقة</b> <span class="nw">Impedance</span>، ورمزها <span class="nw">Z</span>، ووحدتها الأوم.</p>
+<p>وأول حاجة لازم تعرفها: الجهد الكلي في الدائرة <b>مش</b> مجموع جبري لفروق الجهد، لأن الفروق دي مش في نفس الطور. فبنستخدم المتجهات، وبنجمع جمعًا اتجاهيًا.</p>
+
+<h2><span class="n">2</span> دائرة مقاومة أومية R وملف حث L على التوالي</h2>
+<p>من المستحيل عمليًا إنتاج ملف حث خالص من المقاومة الأومية، فبنعتبر إن الملف له مقاومة أومية <span class="nw">R</span> ومفاعلة حثية <span class="nw">X<sub>L</sub></span>. والتيار في كل مكونات التوالي واحد، لكن فروق الجهد بتختلف في الطور:</p>
+<ul>
+  <li>فرق الجهد على المقاومة <span class="nw">V<sub>R</sub></span> في نفس طور التيار.</li>
+  <li>فرق الجهد على الملف <span class="nw">V<sub>L</sub></span> بيتقدم على التيار بـ <span class="nw">90°</span>، يعني بيتقدم على <span class="nw">V<sub>R</sub></span> بـ <span class="nw">90°</span>.</li>
+</ul>
+<div class="law">
+  <div class="law-t">دائرة R و L على التوالي</div>
+  <div class="law-f">V = √(V<sub>R</sub>² + V<sub>L</sub>²)</div>
+  <div class="law-f">Z = √(R² + X<sub>L</sub>²)</div>
+  <div class="law-f">tan θ = V<sub>L</sub> / V<sub>R</sub> = X<sub>L</sub> / R</div>
+  <div class="law-n">والجهد الكلي هو وتر مثلث ضلعيه <span class="nw">V<sub>R</sub></span> و <span class="nw">V<sub>L</sub></span>، وكذلك المعاوقة وتر مثلث ضلعيه <span class="nw">R</span> و <span class="nw">X<sub>L</sub></span>. وزاوية الطور <span class="nw">θ</span> هي الزاوية بين الجهد الكلي والتيار.</div>
+  <div class="law-s"><b>V</b> الجهد الكلي بالفولت · <b>Z</b> المعاوقة بالأوم · <b>R</b> المقاومة الأومية · <b>X<sub>L</sub></b> المفاعلة الحثية · <b>θ</b> زاوية الطور</div>
+</div>
+
+<div class="example">
+<p><b>مثال محلول:</b> تيار متردد تردده <span class="nw">50 Hz</span> يمر في ملف حثه الذاتي <span class="nw">21/220 H</span> ومقاومته الأومية <span class="nw">40 Ω</span>، وفرق الجهد الكلي <span class="nw">80 V</span>. احسب المعاوقة، وشدة التيار، وفرق الجهد على كل من المقاومة والملف.</p>
+<ul class="steps">
+  <li>المفاعلة الحثية: <span class="nw">X<sub>L</sub> = 2 π f L</span></li>
+  <li><span class="nw">X<sub>L</sub> = 2 × (22/7) × 50 × (21/220)</span></li>
+  <li><span class="nw">X<sub>L</sub> = 30 Ω</span></li>
+  <li>المعاوقة: <span class="nw">Z = √(R² + X<sub>L</sub>²)</span></li>
+  <li><span class="nw">Z = √(40² + 30²)</span></li>
+  <li><span class="nw">Z = √(1600 + 900) = 50 Ω</span></li>
+  <li>شدة التيار: <span class="nw">I = V / Z = 80 / 50 = 1.6 A</span></li>
+  <li><span class="nw">V<sub>R</sub> = I R = 1.6 × 40 = 64 V</span></li>
+  <li><span class="nw">V<sub>L</sub> = I X<sub>L</sub> = 1.6 × 30 = 48 V</span></li>
+  <li>ولو جمعناهم جمعًا اتجاهيًا: <span class="nw">√(64² + 48²) = 80 V</span>، وهو نفس جهد المصدر.</li>
+</ul>
+<p class="ans"><b>الإجابة:</b> المعاوقة <span class="nw">50 Ω</span>، والتيار <span class="nw">1.6 A</span>، و <span class="nw">V<sub>R</sub> = 64 V</span> و <span class="nw">V<sub>L</sub> = 48 V</span>.</p>
+<p class="note-s">الكتاب في نفس المثال بيجمع <span class="nw">64</span> و <span class="nw">48</span> جمعًا جبريًا ويطلع <span class="nw">112 V</span>، وده غلط لأن الفرقين مش في نفس الطور، وكمان بيحسب الجذر ويطلع الناتج بوحدة الأوم بدل الفولت. الصح إن الجهد الكلي <span class="nw">80 V</span> زي ما فوق.</p>
+</div>
+
+<h2><span class="n">3</span> دائرة مقاومة أومية R ومكثف C على التوالي</h2>
+<p>هنا التيار في نفس الطور في كل مكونات الدائرة، وفرق الجهد على المقاومة <span class="nw">V<sub>R</sub></span> في نفس طور التيار، لكن فرق الجهد على المكثف <span class="nw">V<sub>C</sub></span> بيتأخر عن التيار بـ <span class="nw">90°</span>، يعني بيتأخر عن <span class="nw">V<sub>R</sub></span> بـ <span class="nw">90°</span>.</p>
+<div class="law">
+  <div class="law-t">دائرة R و C على التوالي</div>
+  <div class="law-f">V = √(V<sub>R</sub>² + V<sub>C</sub>²)</div>
+  <div class="law-f">Z = √(R² + X<sub>C</sub>²)</div>
+  <div class="law-f">tan θ = − V<sub>C</sub> / V<sub>R</sub> = − X<sub>C</sub> / R</div>
+  <div class="law-n">الإشارة السالبة معناها إن التيار متقدم على الجهد الكلي، لأن جهد المكثف متأخر عن التيار.</div>
+</div>
+
+<h2><span class="n">4</span> دائرة R و L و C على التوالي</h2>
+<p>لما نحط التلاتة مع بعض على التوالي، التيار واحد في كلهم، والجهد على الملف بيتقدم على التيار بـ <span class="nw">90°</span>، والجهد على المكثف بيتأخر عن التيار بـ <span class="nw">90°</span>. يعني <span class="nw">V<sub>L</sub></span> و <span class="nw">V<sub>C</sub></span> متعاكسان في الاتجاه، فبيتقاصّوا.</p>
+<div class="law">
+  <div class="law-t">دائرة R و L و C على التوالي</div>
+  <div class="law-f">V = √(V<sub>R</sub>² + (V<sub>L</sub> − V<sub>C</sub>)²)</div>
+  <div class="law-f">Z = √(R² + (X<sub>L</sub> − X<sub>C</sub>)²)</div>
+  <div class="law-f">tan θ = (V<sub>L</sub> − V<sub>C</sub>) / V<sub>R</sub> = (X<sub>L</sub> − X<sub>C</sub>) / R</div>
+  <div class="law-n">والمعاوقة بتعتمد على الفرق بين المفاعلتين مش على مجموعهما، لأن تأثير الملف والمكثف متعاكس.</div>
+</div>
+<p>وبحسب قيمة المفاعلتين، الدائرة بتاخد واحد من تلات أوصاف:</p>
+<ul>
+  <li><b>لو <span class="nw">X<sub>L</sub> &gt; X<sub>C</sub></span>:</b> الدائرة حثية، وزاوية الطور موجبة، والجهد الكلي بيتقدم على التيار، يعني التيار متأخر.</li>
+  <li><b>لو <span class="nw">X<sub>C</sub> &gt; X<sub>L</sub></span>:</b> الدائرة سعوية، وزاوية الطور سالبة، والتيار متقدم على الجهد الكلي.</li>
+  <li><b>لو <span class="nw">X<sub>L</sub> = X<sub>C</sub></span>:</b> المفاعلتين بيلغوا بعض، والدائرة بتسلك سلوك أومي بحت، وزاوية الطور صفر، والتيار والجهد في نفس الطور.</li>
+</ul>
+<p>وحاجة مهمة في الطاقة: الملف والمكثف بيختزنوا طاقة في المجال المغناطيسي والمجال الكهربي وبيتبادلوها مع الدائرة، لكن ما بيستهلكوهاش. الطاقة اللي بتستهلك فعلًا بتتحول حرارة في <b>المقاومة الأومية</b> بس.</p>
+
+<div class="example">
+<p><b>مثال محلول:</b> دائرة تيار متردد فيها ملف حث مهمل المقاومة الأومية، ومقاومة أومية، ومكثف، متصلين على التوالي. فرق الجهد على الملف <span class="nw">80 V</span>، وعلى المقاومة <span class="nw">40 V</span>، وعلى المكثف <span class="nw">50 V</span>، وشدة التيار <span class="nw">2 A</span>. احسب الجهد الكلي، وزاوية الطور، والمقاومة، والقدرة المستهلكة، والمعاوقة.</p>
+<ul class="steps">
+  <li>الجهد الكلي: <span class="nw">V = √(V<sub>R</sub>² + (V<sub>L</sub> − V<sub>C</sub>)²)</span></li>
+  <li><span class="nw">V = √(40² + (80 − 50)²)</span></li>
+  <li><span class="nw">V = √(1600 + 900) = 50 V</span></li>
+  <li>زاوية الطور: <span class="nw">tan θ = (80 − 50) / 40 = 30 / 40 = 3/4</span></li>
+  <li><span class="nw">θ = 37°</span> تقريبًا، وموجبة لأن <span class="nw">V<sub>L</sub> &gt; V<sub>C</sub></span>، يعني الدائرة حثية.</li>
+  <li>المقاومة: <span class="nw">R = V<sub>R</sub> / I = 40 / 2 = 20 Ω</span></li>
+  <li>القدرة المستهلكة: <span class="nw">P = I² R = 4 × 20 = 80 W</span></li>
+  <li>المعاوقة: <span class="nw">Z = V / I = 50 / 2 = 25 Ω</span></li>
+</ul>
+<p class="ans"><b>الإجابة:</b> <span class="nw">V = 50 V</span>، و <span class="nw">θ = 37°</span>، و <span class="nw">R = 20 Ω</span>، و <span class="nw">P = 80 W</span>، و <span class="nw">Z = 25 Ω</span>.</p>
+</div>
+
+<h2><span class="n">5</span> ملخص الدرس</h2>
+<ul>
+  <li>المعاوقة <span class="nw">Z</span> هي المحصلة النهائية لممانعة الدائرة، ووحدتها الأوم.</li>
+  <li>فروق الجهد في التوالي بتتجمع جمعًا اتجاهيًا مش جبريًا، لأنها مختلفة الطور.</li>
+  <li>R و L: <span class="nw">Z = √(R² + X<sub>L</sub>²)</span>، والجهد يتقدم على التيار.</li>
+  <li>R و C: <span class="nw">Z = √(R² + X<sub>C</sub>²)</span>، والتيار يتقدم على الجهد.</li>
+  <li>R و L و C: <span class="nw">Z = √(R² + (X<sub>L</sub> − X<sub>C</sub>)²)</span>، والدائرة حثية أو سعوية أو أومية حسب المفاعلتين.</li>
+  <li>الطاقة بتُستهلك في المقاومة الأومية بس، والملف والمكثف بيختزنوا ويتبادلوا.</li>
+</ul>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 / 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الوحدة الأولى، الفصل الرابع: دوائر التيار المتردد.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>
+window.QUIZ = [
+  {q:'دائرة تيار متردد فيها مقاومة أومية 30 أوم وملف مفاعلته الحثية 40 أوم على التوالي. المعاوقة تساوي؟',
+   o:['10 أوم','50 أوم','70 أوم','1200 أوم'], c:1,
+   e:'Z = √(R² + X(L)²) = √(900 + 1600) = √2500 = 50 Ω. مش جمع جبري، لأن المفاعلة متقدمة 90 درجة عن المقاومة.'},
+  {q:'دائرة فيها مقاومة 12 أوم ومكثف مفاعلته السعوية 16 أوم على التوالي. المعاوقة تساوي؟',
+   o:['4 أوم','20 أوم','28 أوم','192 أوم'], c:1,
+   e:'Z = √(R² + X(C)²) = √(144 + 256) = √400 = 20 Ω.'},
+  {q:'في دائرة R و L و C على التوالي، لو المفاعلة الحثية أكبر من السعوية، الدائرة؟',
+   o:['سعوية والتيار متقدم على الجهد','حثية والجهد يتقدم على التيار','أومية بحتة وفرق الطور صفر','المعاوقة تساوي صفر'], c:1,
+   e:'لما X(L) أكبر من X(C) يبقى (X(L) − X(C)) موجبة، وزاوية الطور موجبة، فالجهد يتقدم على التيار والدائرة حثية.'},
+  {q:'الطاقة الكهربية في دائرة R و L و C على التوالي بتتحول لحرارة في؟',
+   o:['الملف فقط','المكثف فقط','المقاومة الأومية فقط','الملف والمكثف معًا'], c:2,
+   e:'الملف والمكثف بيختزنوا الطاقة ويتبادلوها مع الدائرة، لكن الاستهلاك الحقيقي في صورة حرارة بيحصل في المقاومة الأومية.'},
+  {q:'في دائرة R و L و C، كان جهد الملف 80 فولت وجهد المكثف 50 فولت وجهد المقاومة 40 فولت. ظل زاوية الطور يساوي؟',
+   o:['0.75','1.33','3.25','0.375'], c:0,
+   e:'tan θ = (V(L) − V(C)) / V(R) = (80 − 50) / 40 = 30 / 40 = 0.75، يعني θ = 37° تقريبًا.'}
+];
+</script>
+<script src="quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d3b66">
+<title>لوحة التفعيل | منهج الثانوي</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">لوحة التفعيل</span>
+</header>
+
+<main class="container">
+  <div class="freebar">
+    <span class="dot"></span>
+    <div>
+      <b id="freeLine">باقي 3 من 5 اشتراكات مجانية</b>
+      <small>كل طلب محتاج موافقة عشان المادة تتفتح للطالب.</small>
+    </div>
+  </div>
+
+  <div class="paybox" id="gate" hidden>
+    <div class="field"><label for="gatePw">كلمة سر المشرف</label><input id="gatePw" type="password" autocomplete="current-password" placeholder="••••••"></div>
+    <button class="btn primary block" id="gateBtn">دخول</button>
+    <div class="dupe" id="gateErr" hidden></div>
+  </div>
+
+  <div id="panel" hidden>
+  <h2 class="sec-title">طلبات التفعيل</h2>
+  <p class="note" style="margin:0 0 10px">صورة التحويل بتيجي على واتساب — طابق رقم العملية قبل ما توافق.</p>
+  <div id="list"></div>
+
+  <h2 class="sec-title">الإعدادات</h2>
+  <div class="paybox">
+    <div class="field"><label for="pOne">سعر المادة الواحدة (جنيه)</label><input id="pOne" inputmode="numeric" placeholder="فاضي = مش محدد"></div>
+    <div class="field"><label for="pAll">سعر كل المواد (جنيه)</label><input id="pAll" inputmode="numeric" placeholder="فاضي = مش محدد"></div>
+    <div class="field"><label for="vf">رقم فودافون كاش</label><input id="vf" inputmode="tel" placeholder="01xxxxxxxxx"></div>
+    <div class="field"><label for="ip">لينك إنستاباي</label><input id="ip" placeholder="https://instapay.link/..."></div>
+    <div class="field"><label for="bn">اسم المستفيد</label><input id="bn" placeholder="الاسم اللي بيتحوّل عليه"></div>
+    <div class="field"><label for="fs">عدد المقاعد المجانية</label><input id="fs" inputmode="numeric" value="5"></div>
+    <button class="btn primary block" id="saveBtn">حفظ الإعدادات</button>
+  </div>
+
+  <p class="note" id="savedNote" hidden>اتحفظت.</p>
+  <p class="note">الموافقة بتتسجل في الشيت على طول، والطالب بيتفعّل من غير ما تبعتله حاجة.</p>
+  </div>
+</main>
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

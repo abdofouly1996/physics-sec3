@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d3b66">
+<title>الترانزستور | الفيزياء — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="physics.html" aria-label="رجوع">›</a>
+  <span class="ttl">الفيزياء · الثالث الثانوي</span>
+  <div class="crumbs">الفيزياء / الوحدة الثانية / <b>الدرس الحادي والأربعون</b></div>
+</header>
+
+<main class="container"><p class="lead">الدايود عنده طرفان، والترانزستور عنده تلاتة. الطرف الثالث ده هو اللي عمل الفرق: إشارة صغيرة على طرف بتتحكم في تيار كبير بين الطرفين التانيين. وده اللي خلى التكبير والتحكم الرقمي ممكنين.</p>
+
+<h2><span class="n">1</span> اختراع الترانزستور وأنواعه</h2>
+<ul>
+  <li>اختراع الترانزستور بيرجع لباردين <span class="nw">Bardeen</span> وشوكلي <span class="nw">Shockley</span> وبراتين <span class="nw">Brattain</span>، وده اللي فتح باب الإلكترونيات الحديثة كلها.</li>
+  <li>فيه نوعان من الترانزستور: <span class="nw">npn</span> و <span class="nw">pnp</span>.</li>
+  <li>النوع <span class="nw">npn</span> بيتكون من منطقة <span class="nw">p</span> بين منطقتين <span class="nw">n</span>، والنوع <span class="nw">pnp</span> بيتكون من منطقة <span class="nw">n</span> بين منطقتين <span class="nw">p</span>.</li>
+</ul>
+
+<h2><span class="n">2</span> الأطراف الثلاثة</h2>
+<ul>
+  <li><b>الباعث</b> <span class="nw">Emitter</span>: المنطقة اللي بتبعث حاملات الشحنة.</li>
+  <li><b>القاعدة</b> <span class="nw">Base</span>: المنطقة الوسطى، وسمكها صغير جدًا.</li>
+  <li><b>المجمع</b> <span class="nw">Collector</span>: المنطقة اللي بتجمع الحاملات.</li>
+</ul>
+<p>وفي ترانزستور <span class="nw">npn</span> تكون الوصلة الأولى <span class="nw">np</span> (الباعث – القاعدة) في وضع <b>التوصيل الأمامي</b> <span class="nw">Forward biased</span>، والوصلة الثانية <span class="nw">pn</span> (المجمع – القاعدة) في وضع <b>التوصيل العكسي</b> <span class="nw">Reverse biased</span>.</p>
+
+<h2><span class="n">3</span> التيارات في الترانزستور</h2>
+<p>الإلكترونات الحرة بتنتقل من الباعث للقاعدة، وجزء صغير منها بيتحد مع فجوات في القاعدة (إعادة اتحاد <span class="nw">recombination</span>)، والباقي بيعدي للمجمع. وده معناه إن تيار الباعث بيتقسم لتيار قاعدة صغير وتيار مجمع كبير.</p>
+<div class="law">
+  <div class="law-t">علاقة التيارات</div>
+  <div class="law-f">I<sub>E</sub> = I<sub>C</sub> + I<sub>B</sub></div>
+  <div class="law-n">تيار الباعث = تيار المجمع + تيار القاعدة.</div>
+  <div class="law-s">ولأن تيار القاعدة صغير جدًا، فتيار المجمع قريب من تيار الباعث</div>
+</div>
+<p>وللترانزستور نسبتان مهمتان:</p>
+<ul>
+  <li><b>النسبة α</b>: نسبة تيار المجمع إلى تيار الباعث، <span class="nw">α<sub>E</sub> = I<sub>C</sub> / I<sub>E</sub></span>، وقيمتها قريبة من الواحد لأن عرض القاعدة صغير جدًا.</li>
+  <li><b>النسبة β</b>: نسبة تيار المجمع إلى تيار القاعدة، <span class="nw">β<sub>E</sub> = I<sub>C</sub> / I<sub>B</sub></span>، وهي نسبة تكبير التيار.</li>
+</ul>
+<div class="law">
+  <div class="law-t">العلاقة بين α و β</div>
+  <div class="law-f">β<sub>E</sub> = α<sub>E</sub> / (1 − α<sub>E</sub>)</div>
+  <div class="law-n">وبالعكس: <span class="nw">α<sub>E</sub> = β<sub>E</sub> / (1 + β<sub>E</sub>)</span>.</div>
+  <div class="law-s">لأن <span class="nw">I<sub>C</sub> = α<sub>E</sub> I<sub>E</sub></span> و <span class="nw">I<sub>B</sub> = (1 − α<sub>E</sub>) I<sub>E</sub></span></div>
+</div>
+
+<h2><span class="n">4</span> الترانزستور كمكبر</h2>
+<p>لو وصلنا الترانزستور بحيث يكون الباعث مشتركًا بين دخل الدائرة وخرجها، ووضعنا إشارة كهربية صغيرة في القاعدة، فالإشارة دي بتتحكم في تيار المجمع. فالتغير الصغير في تيار القاعدة بيظهر مكبرًا في تيار المجمع، وده اللي بنسميه <b>فعل الترانزستور</b> <span class="nw">Transistor action</span>.</p>
+
+<h2><span class="n">5</span> الترانزستور كمفتاح</h2>
+<p>لو وصلنا الترانزستور بحيث الباعث مشترك، والمجمع في دائرة فيها مقاومة <span class="nw">R<sub>C</sub></span> وبطارية <span class="nw">V<sub>CC</sub></span>، فبنحصل على:</p>
+<div class="law">
+  <div class="law-t">معادلة دائرة المجمع</div>
+  <div class="law-f">V<sub>CC</sub> = V<sub>CE</sub> + I<sub>C</sub> R<sub>C</sub></div>
+  <div class="law-n"><span class="nw">V<sub>CE</sub></span> فرق الجهد بين المجمع والباعث، و <span class="nw">I<sub>C</sub></span> تيار المجمع، و <span class="nw">R<sub>C</sub></span> المقاومة في الدائرة.</div>
+  <div class="law-s">كل ما تيار المجمع زاد، فرق الجهد بين المجمع والباعث يقل</div>
+</div>
+<ul>
+  <li><b>الترانزستور مغلق (Off)</b>: تيار المجمع صفر تقريبًا، فـ <span class="nw">V<sub>CE</sub> ≈ V<sub>CC</sub></span>، يعني الخرج كبير.</li>
+  <li><b>الترانزستور مفتوح (On)</b>: تيار المجمع كبير، و <span class="nw">V<sub>CE</sub></span> بيقل لحد أدنى قيمة حوالي <span class="nw">0.2 V</span>، يعني الخرج صغير جدًا.</li>
+</ul>
+<p>والقاعدة هي الدخل والخرج بيتاخد من المجمع، فلو دخل كبير الخرج بيبقى صغير، ولو دخل صغير الخرج بيبقى كبير. وده اللي بنسميه <b>العاكس</b> <span class="nw">Inverter</span>، والترانزستور هنا بيعمل زي مفتاح: بيوصل التيار أو بيقطعه.</p>
+
+<div class="example">
+<p><b>مثال محلول:</b> ترانزستور له <span class="nw">α<sub>E</sub> = 0.99</span> وتيار قاعدته <span class="nw">100 µA</span>. احسب <span class="nw">β<sub>E</sub></span> وتيار المجمع.</p>
+<ul class="steps">
+  <li><span class="nw">β<sub>E</sub> = α<sub>E</sub> / (1 − α<sub>E</sub>)</span></li>
+  <li><span class="nw">β<sub>E</sub> = 0.99 ÷ 0.01</span></li>
+  <li><span class="nw">β<sub>E</sub> = 99</span></li>
+  <li><span class="nw">I<sub>C</sub> = β<sub>E</sub> I<sub>B</sub></span></li>
+  <li><span class="nw">I<sub>C</sub> = 99 × 100 × 10⁻⁶</span></li>
+  <li><span class="nw">I<sub>C</sub> = 99 × 10⁻⁴ A = 9.9 mA</span></li>
+</ul>
+<p class="ans"><b>الإجابة:</b> نسبة التكبير <span class="nw">β<sub>E</sub> = 99</span>، وتيار المجمع <span class="nw">99 × 10⁻⁴ A</span> يعني حوالي <span class="nw">9.9 mA</span>. يعني تيار صغير جدًا في القاعدة شغّل تيارًا أكبر منه بحوالي مية مرة في المجمع.</p>
+</div>
+
+<h2><span class="n">6</span> خلاصة الدرس</h2>
+<ul>
+  <li>الترانزستور نوعان: <span class="nw">npn</span> و <span class="nw">pnp</span>، وله تلاتة أطراف: باعث وقاعدة ومجمع.</li>
+  <li>وصلة الباعث–القاعدة أمامية، ووصلة المجمع–القاعدة عكسية.</li>
+  <li><span class="nw">I<sub>E</sub> = I<sub>C</sub> + I<sub>B</sub></span>، و <span class="nw">α<sub>E</sub> = I<sub>C</sub>/I<sub>E</sub></span>، و <span class="nw">β<sub>E</sub> = I<sub>C</sub>/I<sub>B</sub></span>، و <span class="nw">β<sub>E</sub> = α<sub>E</sub>/(1 − α<sub>E</sub>)</span>.</li>
+  <li>كمكبر: إشارة صغيرة في القاعدة بتتحكم في تيار كبير في المجمع. وكمفتاح: بيوصل التيار أو بيقطعه، وبيعمل عاكسًا.</li>
+</ul>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 / 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الوحدة الثانية، الفصل الثامن: الإلكترونيات الحديثة.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>
+window.QUIZ = [
+  {q:'ترتيب مناطق الترانزستور npn من الباعث للمجمع؟',
+   o:['n ثم p ثم n','p ثم n ثم p','n ثم n ثم p','p ثم p ثم n'], c:0,
+   e:'npn يعني منطقة n (باعث) ثم p (قاعدة) ثم n (مجمع).'},
+  {q:'في الترانزستور، وصلة المجمع–القاعدة تكون؟',
+   o:['أمامية','عكسية','متعادلة','لا يوجد جهد'], c:1,
+   e:'وصلة الباعث–القاعدة أمامية، ووصلة المجمع–القاعدة عكسية.'},
+  {q:'لو α = 0.98 فقيمة β تساوي؟',
+   o:['49','50','98','2'], c:0,
+   e:'β = α/(1−α) = 0.98/0.02 = 49.'},
+  {q:'V_CC = V_CE + I_C R_C — لو تيار المجمع زاد؟',
+   o:['V_CE يقل','V_CE يزيد','V_CC يقل','لا يتغير شيء'], c:0,
+   e:'V_CC ثابت، فزيادة I_C R_C معناها نقص V_CE، ولما V_CE يوصل 0.2 V الترانزستور يبقى مفتوح.'},
+  {q:'الترانزستور كمفتاح بيعمل زي؟',
+   o:['مكبر فقط','عاكس Inverter','مقوم','مكثف'], c:1,
+   e:'دخل كبير يعطي خرج صغير والعكس، فبيشتغل عاكسًا Inverter في الدوائر الرقمية.'}
+];
+</script>
+<script src="quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d3b66">
+<title>الإلكترونيات الرقمية والبوابات المنطقية | الفيزياء — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="physics.html" aria-label="رجوع">›</a>
+  <span class="ttl">الفيزياء · الثالث الثانوي</span>
+  <div class="crumbs">الفيزياء / الوحدة الثانية / <b>الدرس الثاني والأربعون</b></div>
+</header>
+
+<main class="container"><p class="lead">كل الأجهزة اللي حوالينا بتحول الكميات الطبيعية لإشارات كهربية، وبعدين بتعالجها. الفرق بين جيل وأجيال إن الإشارة بقت تتحول لأرقام: صفر وواحد. والبوابات المنطقية هي اللي بتعمل العمليات على الأرقام دي.</p>
+
+<h2><span class="n">1</span> من الكمية الطبيعية للإشارة الكهربية</h2>
+<ul>
+  <li>المايكروفون بيحول الصوت لإشارة كهربية، والكاميرا بتحول الصورة لإشارة كهربية.</li>
+  <li>وفي التليفزيون: الصورة والصوت بيتحولوا لإشارة كهربية، وبعدين لإشارة كهرومغناطيسية بتنتشر في الفضاء.</li>
+  <li>وفي الاستقبال: الإشارة الكهرومغناطيسية بتتحول لإشارة كهربية في الهوائي، وبعدين لصوت وصورة في الجهاز.</li>
+</ul>
+<p>الإلكترونيات اللي بتتعامل مع الكميات الطبيعية دي بشكل متصل اسمها <b>الإلكترونيات التماثلية</b> <span class="nw">Analog Electronics</span>. لكن ظهر نوع حديث اسمها <b>الإلكترونيات الرقمية</b> <span class="nw">Digital Electronics</span>.</p>
+
+<h2><span class="n">2</span> النظام الثنائي</h2>
+<p>في الإلكترونيات الرقمية، الإشارة الكهربية مش بتتبعت متصلة، لكن بتاخد قيمتين بس: <span class="nw">0</span> و <span class="nw">1</span>. النظام ده اسمه <b>النظام الثنائي</b> <span class="nw">Binary Code</span>، وأساسه <span class="nw">2</span>.</p>
+<p>في النظام العشري بنكتب <span class="nw">17</span> كده: <span class="nw">7 × 10⁰ + 1 × 10¹</span>. وفي الثنائي بنستخدم خانات بتقابل <span class="nw">2⁰</span> و <span class="nw">2¹</span> و <span class="nw">2²</span> ... وهكذا. ومثال الكتاب: <span class="nw">3 = 1 × 2⁰ + 1 × 2¹</span>.</p>
+<p>وكل عدد أو حرف بيتحول لإشارات رقمية عن طريق <b>التشفير</b> <span class="nw">Coding</span>. والجهاز اللي بيحول الإشارة التماثلية لرقمية اسمه <b>محول تماثلي إلى رقمي</b> <span class="nw">Analog to Digital Converter</span>، والجهاز العكسي اسمه <b>محول رقمي إلى تماثلي</b> <span class="nw">Digital to Analog Converter</span>.</p>
+
+<h2><span class="n">3</span> ليه الرقمي أفضل؟</h2>
+<p>في الطبيعة فيه إشارات كهربية غير منتظمة وغير مفيدة اسمها <b>الضوضاء الكهربية</b> <span class="nw">Electrical Noise</span>، مصدرها الحركة العشوائية للشحنات. الضوضاء دي بتتداخل مع الإشارة اللي بتحمل المعلومات وبتشوهها، وبتظهر مثلًا في محطة إذاعة ضعيفة أو تليفزيون ضعيف أو هوائي ضعيف، أو نقاط بيضاء وسوداء على الشاشة.</p>
+<ul>
+  <li>في الإلكترونيات التماثلية: الضوضاء بتتضاف للإشارة، فقيمة الإشارة تتغير، ومش بنقدر نتخلص منها.</li>
+  <li>في الإلكترونيات الرقمية: المعلومات مش في قيمة الإشارة نفسها، لكن في الكود، هل عندنا <span class="nw">0</span> ولا <span class="nw">1</span>. فلو الضوضاء غيّرت القيمة شوية، الكود لسه مقروء، وده اللي بيخلي الرقمي أدق وأقوى.</li>
+</ul>
+<p>وعشان كده دخلت في كل حاجة: الموبايل والقنوات الفضائية وأقراص الليزر والكمبيوتر.</p>
+
+<h2><span class="n">4</span> البوابات المنطقية</h2>
+<p>البوابات المنطقية <span class="nw">Logic Gates</span> هي دوائر إلكترونية بتستقبل مدخل أو أكثر وتطلع مخرج واحد، وبتعمل عمليات منطقية زي العكس والتوافق والاختيار، ومبنية على الجبر الثنائي.</p>
+
+<h3>بوابة العكس <span class="nw">NOT</span></h3>
+<p>لها مدخل واحد ومخرج واحد، والمخرج دائمًا عكس الدخل.</p>
+<ul class="steps">
+  <li>الدخل <span class="nw">0</span> ← الخرج <span class="nw">1</span></li>
+  <li>الدخل <span class="nw">1</span> ← الخرج <span class="nw">0</span></li>
+</ul>
+
+<h3>بوابة التوافق <span class="nw">AND</span></h3>
+<p>لها مدخلان أو أكثر ومخرج واحد، ومخرجها <span class="nw">1</span> بس لما كل المدخلات تكون <span class="nw">1</span>.</p>
+<ul class="steps">
+  <li><span class="nw">0 0</span> ← <span class="nw">0</span></li>
+  <li><span class="nw">0 1</span> ← <span class="nw">0</span></li>
+  <li><span class="nw">1 0</span> ← <span class="nw">0</span></li>
+  <li><span class="nw">1 1</span> ← <span class="nw">1</span></li>
+</ul>
+<p>وممكن تمثيلها بمفتاحين على التوالي: لازم الاتنين مقفولين عشان التيار يمر والمصباح يضيء.</p>
+
+<h3>بوابة الاختيار <span class="nw">OR</span></h3>
+<p>لها مدخلان أو أكثر ومخرج واحد، ومخرجها <span class="nw">1</span> لو واحد على الأقل من المدخلات <span class="nw">1</span>.</p>
+<ul class="steps">
+  <li><span class="nw">0 0</span> ← <span class="nw">0</span></li>
+  <li><span class="nw">0 1</span> ← <span class="nw">1</span></li>
+  <li><span class="nw">1 0</span> ← <span class="nw">1</span></li>
+  <li><span class="nw">1 1</span> ← <span class="nw">1</span></li>
+</ul>
+<p>وممكن تمثيلها بمفتاحين على التوازي: يكفي إن واحد منهم يتقفل عشان التيار يمر.</p>
+
+<div class="law">
+  <div class="law-t">ملخص البوابات التلاتة</div>
+  <div class="law-f">NOT · AND · OR</div>
+  <div class="law-n">NOT بتعكس، و AND عايزة الكل <span class="nw">1</span>، و OR عايزة واحد على الأقل <span class="nw">1</span>.</div>
+  <div class="law-s">وكل عمليات الكمبيوتر مبنية على البوابات دي</div>
+</div>
+
+<div class="example">
+<p><b>مثال محلول:</b> اكتب العدد <span class="nw">17</span> في النظام الثنائي.</p>
+<ul class="steps">
+  <li>أكبر قوة لـ<span class="nw">2</span> أصغر من أو تساوي <span class="nw">17</span> هي <span class="nw">2⁴ = 16</span></li>
+  <li><span class="nw">17 − 16 = 1</span></li>
+  <li><span class="nw">1 = 1 × 2⁰</span></li>
+  <li><span class="nw">17 = 16 + 0 + 0 + 0 + 1</span></li>
+  <li><span class="nw">17 = 1×2⁴ + 1×2⁰</span></li>
+  <li><span class="nw">17 = 10001</span></li>
+</ul>
+<p class="ans"><b>الإجابة:</b> <span class="nw">17 = 10001</span> في النظام الثنائي. ولاحظ إن الخانات بتتقري من اليمين للشمال: <span class="nw">2⁰</span> ثم <span class="nw">2¹</span> وهكذا.</p>
+</div>
+
+<h2><span class="n">5</span> خلاصة الدرس</h2>
+<ul>
+  <li>الإلكترونيات التماثلية بتتعامل مع إشارة متصلة، والرقمية بتاخد قيمتين <span class="nw">0</span> و <span class="nw">1</span>.</li>
+  <li>النظام الثنائي أساسه <span class="nw">2</span>، والتحويل بيتم بالخانات <span class="nw">2⁰</span> و <span class="nw">2¹</span> و <span class="nw">2²</span> ...</li>
+  <li>الضوضاء الكهربية بتشوه الإشارة التماثلية، لكن الرقمي بيقاومها لأن المعلومة في الكود مش في القيمة.</li>
+  <li>البوابات: NOT عكس، AND كل المدخلات <span class="nw">1</span>، OR واحد على الأقل <span class="nw">1</span>.</li>
+</ul>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 / 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الوحدة الثانية، الفصل الثامن: الإلكترونيات الحديثة.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>
+window.QUIZ = [
+  {q:'أساس النظام الثنائي هو؟',
+   o:['2','8','10','16'], c:0,
+   e:'النظام الثنائي أساسه 2، وبيستخدم رمزين بس: 0 و 1.'},
+  {q:'بوابة AND مخرجها يكون 1 عندما؟',
+   o:['أي مدخل يساوي 1','كل المدخلات تساوي 1','كل المدخلات تساوي 0','المدخلات مختلفة'], c:1,
+   e:'AND توافق: لازم كل المدخلات 1 عشان المخرج يبقى 1، زي مفتاحين على التوالي.'},
+  {q:'بوابة NOT مخرجها مع دخل 1؟',
+   o:['1','0','2','لا يوجد مخرج'], c:1,
+   e:'NOT بتعكس: دخل 1 يعطي خرج 0، ودخل 0 يعطي خرج 1.'},
+  {q:'محول تماثلي إلى رقمي وظيفته؟',
+   o:['تحويل الإشارة الرقمية لتماثلية','تحويل الإشارة التماثلية لرقمية','تكبير الإشارة','تقويم التيار'], c:1,
+   e:'المحول التماثلي إلى رقمي بيحول الإشارة التماثلية لإشارات رقمية، والمحول الرقمي إلى تماثلي بيعمل العكس.'},
+  {q:'العدد 17 في النظام الثنائي يساوي؟',
+   o:['10001','11001','1001','10111'], c:0,
+   e:'17 = 16 + 1 = 1×2⁴ + 1×2⁰، يعني 10001.'}
+];
+</script>
+<script src="quiz.js"></script>
+</body>
+</html>

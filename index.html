@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d3b66">
+<title>منهج الثانوي — شرح مكتوب وصوتي وأسئلة</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="appbar">
+  <div class="brand">
+    <span class="logo">م</span>
+    <div>
+      <strong>منهج الثانوي</strong>
+      <small>شرح مناهج مصر · 2026 / 2027</small>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>شرح كل دروس الثانوي<br><span>مكتوب، بصوت، وأسئلة</span></h1>
+    <p>اختار النظام والصف والمسار، اقرا الشرح، اسمعه بصوت المدرس، وحل أسئلة بتصحيح فوري.</p>
+  </section>
+
+  <section>
+    <h2 class="sec-title">النظام</h2>
+    <div class="sys" id="sys"></div>
+    <p class="hint" id="sysNote"></p>
+  </section>
+
+  <section id="gradeSec">
+    <h2 class="sec-title">الصف</h2>
+    <div class="chips" id="grades"></div>
+  </section>
+
+  <section id="trackSec">
+    <h2 class="sec-title" id="trackTitle">المسار</h2>
+    <div class="chips" id="tracks"></div>
+    <p class="hint" id="trackHint"></p>
+  </section>
+
+  <section>
+    <h2 class="sec-title">المواد</h2>
+    <div class="grid" id="subjects"></div>
+  </section>
+
+  <section class="trust" style="margin-top:18px">
+    <b>الموقع مفتوح مجانًا دلوقتي</b>
+    <p>كل الدروس والمذكرات والأسئلة مفتوحة للقراءة والمذاكرة من غير تسجيل ولا دفع. الاشتراك هيتفتح بعد كده، وهنعلن هنا لما يبقى جاهز.</p>
+  </section>
+
+  <p class="note">نموذج تجريبي — مادة الفيزياء (ثانوية عامة · تالتة ثانوي) هي المتاحة حاليًا. المواد والمسارات مأخوذة من قرارات وزارة التربية والتعليم للسنة الدراسية 2026 / 2027.</p>
+</main>
+
+<script>
+(function(){
+  var ICONS = {
+    physics:'<circle cx="12" cy="12" r="1.9"/><ellipse cx="12" cy="12" rx="9.5" ry="4"/><ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(120 12 12)"/>',
+    chemistry:'<path d="M9.5 3h5M10.5 3v6L5.6 19a1.9 1.9 0 0 0 1.7 2.8h9.4a1.9 1.9 0 0 0 1.7-2.8L13.5 9V3"/><path d="M7.6 15.5h8.8"/>',
+    biology:'<path d="M8.5 3.5c0 4.5 7 4.5 7 8.5s-7 4-7 8.5"/><path d="M15.5 3.5c0 4.5-7 4.5-7 8.5s7 4 7 8.5"/><path d="M9.6 7.5h4.8M9.6 16.5h4.8"/>',
+    math:'<path d="M4 19.5h16L12 4.5z"/><path d="M9.5 14.5h2M12 9.5h1.6"/>',
+    arabic:'<path d="M12 6.5c-1.6-1.5-3.7-2.1-6.2-2.1v12.4c2.5 0 4.6.6 6.2 2.1 1.6-1.5 3.7-2.1 6.2-2.1V4.4c-2.5 0-4.6.6-6.2 2.1z"/><path d="M12 6.5v12.4"/>',
+    english:'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.8 3.2 2.8 13.8 0 17M12 3.5c-2.8 3.2-2.8 13.8 0 17"/>',
+    history:'<path d="M4 20.5h16M5.5 20.5V9.5M18.5 20.5V9.5M9.2 20.5V9.5M14.8 20.5V9.5M3.5 9.5h17L12 4z"/>',
+    geography:'<circle cx="12" cy="12" r="8.5"/><path d="M7 8.5c2 .8 3.2-.6 5 0s2.4 2.6 1.2 3.6c-1.2 1-3 .4-3.6 1.6-.6 1.2.4 2.6 1.6 3.2"/>',
+    philosophy:'<path d="M12 3.5a6.5 6.5 0 0 0-3.7 11.8c.5.4.9 1 .9 1.7v.5h5.6v-.5c0-.7.4-1.3.9-1.7A6.5 6.5 0 0 0 12 3.5z"/><path d="M9.5 20.5h5"/>',
+    psychology:'<path d="M15.5 20.5v-2.2c2.4-1.2 3.9-3.6 3.9-6.4A7.4 7.4 0 0 0 12 4.5 7.4 7.4 0 0 0 4.6 11.9c0 2.8 1.5 5.2 3.9 6.4v2.2"/><path d="M9 20.5h6"/>',
+    accounting:'<rect x="4.5" y="3.5" width="15" height="17" rx="2"/><path d="M8 7.5h8M8 11.5h2.5M13.5 11.5H16M8 15.5h2.5M13.5 15.5H16"/>',
+    business:'<rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3.5 12.5h17"/>',
+    economics:'<path d="M4 19.5h16"/><path d="M6.5 19.5v-5M11 19.5V8M15.5 19.5v-8M20 19.5V5"/>',
+    statistics:'<circle cx="7" cy="16.5" r="1.6"/><circle cx="12" cy="9" r="1.6"/><circle cx="17.5" cy="14" r="1.6"/><path d="M4 20.5h16"/>',
+    programming:'<path d="M9 7.5 4.5 12 9 16.5M15 7.5 19.5 12 15 16.5"/>',
+    finance:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v9M9.6 10h4.8M9.6 14h4.8"/>',
+    lang2:'<path d="M4 6.5h9M8.5 4.5v2M11 6.5c0 4-3 6.5-6.5 7.5M5.5 9c1 2.6 3 4.2 5.5 5"/><path d="M12.5 20l3.5-8 3.5 8M13.9 17.4h4.2"/>',
+    religion:'<path d="M12 3.5v17M7 20.5h10M5.5 8.5c0-2 1.6-3.4 3.6-3.4 1.3 0 2.4.7 2.9 1.8.5-1.1 1.6-1.8 2.9-1.8 2 0 3.6 1.4 3.6 3.4 0 3.4-4.6 5.6-6.5 7-1.9-1.4-6.5-3.6-6.5-7z"/>'
+  };
+  var COLORS = {
+    physics:'#0f766e', chemistry:'#7c3aed', biology:'#15803d', math:'#1d4ed8', arabic:'#b45309',
+    english:'#475569', history:'#a16207', geography:'#0e7490', philosophy:'#9333ea', psychology:'#be185d',
+    accounting:'#0f766e', business:'#1d4ed8', economics:'#b45309', statistics:'#7c3aed', programming:'#0e7490',
+    finance:'#475569', lang2:'#be185d', religion:'#0f766e'
+  };
+
+  function S(k,n,t,avail){ return {k:k,n:n,t:t,avail:!!avail}; }
+
+  var DATA = {
+    prep: {
+      name:'أولى ثانوي',
+      sub:'السنة التمهيدية · 6 مواد أساسية',
+      note:'أولى ثانوي سنة تمهيدية (نقل عادية) مش بتتحسب في شهادة الثانوية العامة. المواد 6 أساسية بتتحسب في المجموع (600 درجة)، و3 مواد نجاح ورسوب بس.',
+      grades:[
+        { id:'1', name:'أولى ثانوي', tracks:[
+          { id:'all', name:'كل الطلبة', hint:'6 مواد أساسية × 100 درجة = 600 درجة: عربي، لغة أولى، رياضيات، تاريخ مصري، فلسفة ومنطق، علوم متكاملة.',
+            subjects:[S('arabic','اللغة العربية','أساسية · 100 درجة'), S('english','اللغة الأجنبية الأولى','أساسية · 100 درجة'), S('math','الرياضيات','أساسية · 100 درجة'), S('history','التاريخ المصري','أساسية · 100 درجة'), S('philosophy','الفلسفة والمنطق','أساسية · 100 درجة'), S('physics','العلوم المتكاملة','أساسية · 100 درجة'), S('lang2','اللغة الأجنبية الثانية','نجاح ورسوب'), S('programming','البرمجة وعلوم الحاسب','نجاح ورسوب'), S('religion','التربية الدينية','نجاح ورسوب')] }
+        ]}
+      ]
+    },
+    general: {
+      name:'ثانوية عامة',
+      sub:'تالتة ثانوي · علمي علوم / علمي رياضة / أدبي',
+      note:'الأول والثاني الثانوي مش من الثانوية العامة — الطالب بيدرس بنظام البكالوريا.',
+      grades:[
+        { id:'3', name:'تالتة ثانوي', tracks:[
+          { id:'sci', name:'علمي علوم', hint:'شعبة علمي علوم: أحياء وكيمياء وفيزياء، جنب المواد الأساسية.',
+            subjects:[S('physics','الفيزياء','علمي علوم · علمي رياضة',true), S('chemistry','الكيمياء','علمي علوم'), S('biology','الأحياء','علمي علوم'), S('arabic','اللغة العربية','كل الشعب'), S('english','اللغة الإنجليزية','كل الشعب')] },
+          { id:'sci-math', name:'علمي رياضة', hint:'شعبة علمي رياضة: رياضيات وفيزياء وكيمياء، جنب المواد الأساسية.',
+            subjects:[S('physics','الفيزياء','علمي علوم · علمي رياضة',true), S('math','الرياضيات','علمي رياضة'), S('chemistry','الكيمياء','علمي رياضة'), S('arabic','اللغة العربية','كل الشعب'), S('english','اللغة الإنجليزية','كل الشعب')] },
+          { id:'lit', name:'أدبي', hint:'شعبة أدبي: تاريخ وجغرافيا وفلسفة ومنطق وعلم نفس، جنب المواد الأساسية.',
+            subjects:[S('arabic','اللغة العربية','كل الشعب'), S('english','اللغة الإنجليزية','كل الشعب'), S('history','التاريخ','أدبي'), S('geography','الجغرافيا','أدبي'), S('philosophy','الفلسفة والمنطق','أدبي'), S('psychology','علم النفس والاجتماع','أدبي')] }
+        ]}
+      ]
+    },
+    bac: {
+      name:'البكالوريا',
+      sub:'تانية وتالتة ثانوي · 4 مسارات',
+      note:'نظام منفصل عن الثانوية العامة: مناهج مختلفة، ومواد المجموع مختلفة. كل مادة هنا بتاعة البكالوريا بس.',
+      grades:[
+        { id:'2', name:'تانية ثانوي', tracks:[
+          { id:'med', name:'الطب وعلوم الحياة', hint:'أساسي لكل المسارات: عربي + لغة أجنبية أولى + تاريخ. والتخصص مادة واحدة: فيزياء أو رياضيات. ومعاهم الثقافة المالية (مش بتتحسب في المجموع).',
+            subjects:[S('physics','الفيزياء','تخصص · اختيار'), S('math','الرياضيات','تخصص · اختيار'), S('arabic','اللغة العربية','أساسي'), S('english','اللغة الأجنبية الأولى','أساسي'), S('history','التاريخ','أساسي'), S('finance','الثقافة المالية','مش في المجموع')] },
+          { id:'eng', name:'الهندسة وعلوم الحاسب', hint:'أساسي: عربي + لغة أولى + تاريخ. والتخصص: كيمياء أو برمجة وذكاء اصطناعي.',
+            subjects:[S('chemistry','الكيمياء','تخصص · اختيار'), S('programming','البرمجة والذكاء الاصطناعي','تخصص · اختيار'), S('arabic','اللغة العربية','أساسي'), S('english','اللغة الأجنبية الأولى','أساسي'), S('history','التاريخ','أساسي'), S('finance','الثقافة المالية','مش في المجموع')] },
+          { id:'biz', name:'الأعمال', hint:'أساسي: عربي + لغة أولى + تاريخ. والتخصص: محاسبة أو إدارة أعمال.',
+            subjects:[S('accounting','المحاسبة','تخصص · اختيار'), S('business','إدارة الأعمال','تخصص · اختيار'), S('arabic','اللغة العربية','أساسي'), S('english','اللغة الأجنبية الأولى','أساسي'), S('history','التاريخ','أساسي'), S('finance','الثقافة المالية','مش في المجموع')] },
+          { id:'art', name:'الآداب والفنون', hint:'أساسي: عربي + لغة أولى + تاريخ. والتخصص: علم النفس أو لغة أجنبية ثانية.',
+            subjects:[S('psychology','علم النفس','تخصص · اختيار'), S('lang2','اللغة الأجنبية الثانية','تخصص · اختيار'), S('arabic','اللغة العربية','أساسي'), S('english','اللغة الأجنبية الأولى','أساسي'), S('history','التاريخ','أساسي'), S('finance','الثقافة المالية','مش في المجموع')] }
+        ]},
+        { id:'3', name:'تالتة ثانوي', tracks:[
+          { id:'med', name:'الطب وعلوم الحياة', hint:'مادتين تخصصيتين مستوى متقدم بتتحسب في المجموع، ومعاهم المواد الأساسية.',
+            subjects:[S('biology','الأحياء','مستوى متقدم'), S('chemistry','الكيمياء','مستوى متقدم'), S('arabic','اللغة العربية','أساسي'), S('english','اللغة الأجنبية الأولى','أساسي')] },
+          { id:'eng', name:'الهندسة وعلوم الحاسب', hint:'مادتين تخصصيتين مستوى متقدم بتتحسب في المجموع، ومعاهم المواد الأساسية.',
+            subjects:[S('math','الرياضيات','مستوى متقدم'), S('physics','الفيزياء','مستوى متقدم'), S('arabic','اللغة العربية','أساسي'), S('english','اللغة الأجنبية الأولى','أساسي')] },
+          { id:'biz', name:'الأعمال', hint:'مادتين تخصصيتين مستوى متقدم بتتحسب في المجموع، ومعاهم المواد الأساسية.',
+            subjects:[S('economics','الاقتصاد','مستوى متقدم'), S('math','الرياضيات','مستوى متقدم'), S('arabic','اللغة العربية','أساسي'), S('english','اللغة الأجنبية الأولى','أساسي')] },
+          { id:'art', name:'الآداب والفنون', hint:'مادتين تخصصيتين مستوى متقدم بتتحسب في المجموع، ومعاهم المواد الأساسية.',
+            subjects:[S('geography','الجغرافيا','مستوى متقدم'), S('statistics','الإحصاء','مستوى متقدم'), S('arabic','اللغة العربية','أساسي'), S('english','اللغة الأجنبية الأولى','أساسي')] }
+        ]}
+      ]
+    }
+  };
+
+  var state = { sys:'prep', grade:'1', track:'all' };
+
+  function svg(k){
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + (ICONS[k] || ICONS.arabic) + '</svg>';
+  }
+
+  function renderSys(){
+    var box = document.getElementById('sys');
+    box.innerHTML = '';
+    ['prep','general','bac'].forEach(function(key){
+      var d = DATA[key];
+      var el = document.createElement('button');
+      el.className = 'syscard' + (state.sys === key ? ' active' : '');
+      el.innerHTML = '<strong>' + d.name + '</strong><small>' + d.sub + '</small>';
+      el.addEventListener('click', function(){
+        state.sys = key;
+        state.grade = DATA[key].grades[0].id;
+        state.track = DATA[key].grades[0].tracks[0].id;
+        render();
+      });
+      box.appendChild(el);
+    });
+    document.getElementById('sysNote').textContent = DATA[state.sys].note;
+  }
+
+  function gradeObj(){
+    var g = DATA[state.sys].grades;
+    for (var i=0;i<g.length;i++) if (g[i].id === state.grade) return g[i];
+    return g[0];
+  }
+  function trackObj(){
+    var t = gradeObj().tracks;
+    for (var i=0;i<t.length;i++) if (t[i].id === state.track) return t[i];
+    return t[0];
+  }
+
+  function renderGrades(){
+    var box = document.getElementById('grades');
+    box.innerHTML = '';
+    DATA[state.sys].grades.forEach(function(g){
+      var b = document.createElement('button');
+      b.className = 'chip' + (state.grade === g.id ? ' active' : '');
+      b.textContent = g.name;
+      b.addEventListener('click', function(){
+        state.grade = g.id;
+        state.track = g.tracks[0].id;
+        render();
+      });
+      box.appendChild(b);
+    });
+  }
+
+  function renderTracks(){
+    var box = document.getElementById('tracks');
+    box.innerHTML = '';
+    gradeObj().tracks.forEach(function(t){
+      var b = document.createElement('button');
+      b.className = 'chip' + (state.track === t.id ? ' active' : '');
+      b.textContent = t.name;
+      b.addEventListener('click', function(){ state.track = t.id; render(); });
+      box.appendChild(b);
+    });
+    document.getElementById('trackTitle').textContent = state.sys === 'bac' ? 'المسار' : 'الشعبة';
+    document.getElementById('trackHint').textContent = trackObj().hint;
+  }
+
+  function renderSubjects(){
+    var box = document.getElementById('subjects');
+    box.innerHTML = '';
+    trackObj().subjects.forEach(function(s){
+      var el = document.createElement(s.avail ? 'a' : 'div');
+      el.className = 'card' + (s.avail ? ' available' : '');
+      if (s.avail) el.href = 'physics.html';
+      el.innerHTML =
+        '<span class="badge' + (s.avail ? ' ok' : '') + '">' + (s.avail ? 'متاح' : 'قريبًا') + '</span>' +
+        '<span class="ico" style="color:' + (COLORS[s.k] || '#475569') + '">' + svg(s.k) + '</span>' +
+        '<strong>' + s.n + '</strong><small>' + s.t + '</small>';
+      box.appendChild(el);
+    });
+  }
+
+  function render(){
+    var multiGrade = DATA[state.sys].grades.length > 1;
+    var multiTrack = gradeObj().tracks.length > 1;
+    document.getElementById('gradeSec').style.display = multiGrade ? '' : 'none';
+    document.getElementById('trackSec').style.display = multiTrack ? '' : 'none';
+    renderSys(); renderGrades(); renderTracks(); renderSubjects();
+  }
+  render();
+})();
+</script>
+</body>
+</html>
