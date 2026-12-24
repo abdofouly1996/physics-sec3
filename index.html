@@ -228,7 +228,7 @@
       var b=document.createElement('button');b.type='button';
       b.className='chip'+(state.level===key?' active':'');b.setAttribute('role','tab');
       b.setAttribute('aria-selected',state.level===key?'true':'false');b.textContent=DATA[key].name;
-      b.addEventListener('click',function(){setSystemDefault(key,'secondary');render();});box.appendChild(b);
+      b.addEventListener('click',function(){setSystemDefault(key,key==='azhar'?'bac':'secondary');render();});box.appendChild(b);
     });
   }
   function renderSystems(){
