@@ -93,7 +93,17 @@
     mutalaa:'<path d="M6 4.5h9a3 3 0 0 1 3 3v12H9a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 12.5h6"/>',
     mantiq:'<circle cx="8" cy="9" r="2.6"/><circle cx="16" cy="9" r="2.6"/><circle cx="12" cy="17" r="2.6"/><path d="M9.8 11.2l1.2 3.2M14.2 11.2L13 14.4M10.6 9h2.8"/>',
     thaqafa:'<circle cx="12" cy="12" r="8.5"/><path d="M4 12h16M12 3.5c2.8 3.2 2.8 13.8 0 17M12 3.5c-2.8 3.2-2.8 13.8 0 17"/>',
-    fiqh2:'<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M8 4.5v15M11 9h5M11 12.5h5"/>'
+    fiqh2:'<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M8 4.5v15M11 9h5M11 12.5h5"/>',
+    tafsir2:'<path d="M4 5.5c2.6 0 4.6.6 6.2 2.1V19c-1.6-1.5-3.6-2.1-6.2-2.1zM20 5.5c-2.6 0-4.6.6-6.2 2.1V19c1.6-1.5 3.6-2.1 6.2-2.1z"/>',
+    hadith2:'<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M8 4.5v15M11 9h5M11 12.5h5"/>',
+    tawhid2:'<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>',
+    nahw2:'<path d="M4 19.5h16M6.5 19.5V8M11 19.5V5M15.5 19.5v-7M20 19.5V9"/>',
+    sarf2:'<path d="M4 12h16M7 8.5h10M7 15.5h10M12 4.5v15"/>',
+    balagha2:'<path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8L3.5 9.7l5.9-.9z"/>',
+    adab2:'<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M8 4.5v15M11 9h5M11 12.5h5"/>',
+    mutalaa2:'<path d="M6 4.5h9a3 3 0 0 1 3 3v12H9a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 12.5h6"/>',
+    mantiq2:'<circle cx="8" cy="9" r="2.6"/><circle cx="16" cy="9" r="2.6"/><circle cx="12" cy="17" r="2.6"/><path d="M9.8 11.2l1.2 3.2M14.2 11.2L13 14.4M10.6 9h2.8"/>',
+    thaqafa2:'<circle cx="12" cy="12" r="8.5"/><path d="M4 12h16M12 3.5c2.8 3.2 2.8 13.8 0 17M12 3.5c-2.8 3.2-2.8 13.8 0 17"/>'
   };
   var COLORS = {
     physics:'#0f766e', chemistry:'#7c3aed', biology:'#15803d', math:'#1d4ed8', arabic:'#b45309',
@@ -102,7 +112,8 @@
     finance:'#475569', lang2:'#be185d', religion:'#0f766e',
     fiqh:'#0f766e', tafsir:'#15803d', hadith:'#4f46e5', tawhid:'#0e7490', nahw:'#b45309',
     sarf:'#7c3aed', balagha:'#9333ea', adab:'#a16207', mutalaa:'#0e7490', mantiq:'#1d4ed8',
-    thaqafa:'#be185d', fiqh2:'#115e59', book:'#475569'
+    thaqafa:'#be185d', fiqh2:'#115e59', book:'#475569',
+    tafsir2:'#15803d', hadith2:'#4f46e5', tawhid2:'#0e7490', nahw2:'#b45309', sarf2:'#7c3aed', balagha2:'#9333ea', adab2:'#a16207', mutalaa2:'#0e7490', mantiq2:'#1d4ed8', thaqafa2:'#be185d'
   };
 
   function S(k,n,t,avail){ return {k:k,n:n,t:t,avail:!!avail}; }
@@ -168,16 +179,16 @@
           {id:'2',name:'تانية ثانوي',status:'متاح جزئيًا',tracks:[
             {id:'hanafi',name:'الفقه الحنفي',hint:'الفقه الحنفي متاح (٩٧ درسًا)، وباقي مواد الصف تظهر «قريبًا» لحين تجهيزها.',subjects:[
               S('fiqh2','الفقه الحنفي','تانية ثانوي أزهر · ٩٧ درس',true),
-              S('tafsir','التفسير وعلوم القرآن','تانية ثانوي أزهر'),
-              S('hadith','الحديث وعلومه','تانية ثانوي أزهر'),
-              S('tawhid','التوحيد','تانية ثانوي أزهر'),
-              S('nahw','النحو (شرح ابن عقيل)','تانية ثانوي أزهر'),
-              S('sarf','الصرف','تانية ثانوي أزهر'),
-              S('balagha','البلاغة','تانية ثانوي أزهر'),
-              S('adab','الأدب والنصوص','تانية ثانوي أزهر'),
-              S('mutalaa','المطالعة والإنشاء','تانية ثانوي أزهر'),
-              S('mantiq','المنطق','تانية ثانوي أزهر'),
-              S('thaqafa','الثقافة الإسلامية','تانية ثانوي أزهر')
+              S('tafsir2','التفسير وعلوم القرآن','تانية ثانوي أزهر'),
+              S('hadith2','الحديث وعلومه','تانية ثانوي أزهر'),
+              S('tawhid2','التوحيد','تانية ثانوي أزهر'),
+              S('nahw2','النحو (شرح ابن عقيل)','تانية ثانوي أزهر'),
+              S('sarf2','الصرف','تانية ثانوي أزهر'),
+              S('balagha2','البلاغة','تانية ثانوي أزهر'),
+              S('adab2','الأدب والنصوص','تانية ثانوي أزهر'),
+              S('mutalaa2','المطالعة والإنشاء','تانية ثانوي أزهر'),
+              S('mantiq2','المنطق','تانية ثانوي أزهر'),
+              S('thaqafa2','الثقافة الإسلامية','تانية ثانوي أزهر')
             ]}]},
           {id:'3',name:'تالتة ثانوي',status:'قريبًا',tracks:[]}]}
       }
@@ -201,7 +212,17 @@
     mutalaa:'https://abdofouly1996.github.io/azhar1/mutalaa.html',
     mantiq:'https://abdofouly1996.github.io/azhar1/mantiq.html',
     thaqafa:'https://abdofouly1996.github.io/azhar1/thaqafa.html',
-    fiqh2:'https://abdofouly1996.github.io/azhar1/fiqh2.html'
+    fiqh2:'https://abdofouly1996.github.io/azhar1/fiqh2.html',
+    tafsir2:'https://abdofouly1996.github.io/azhar1/tafsir2.html',
+    hadith2:'https://abdofouly1996.github.io/azhar1/hadith2.html',
+    tawhid2:'https://abdofouly1996.github.io/azhar1/tawhid2.html',
+    nahw2:'https://abdofouly1996.github.io/azhar1/nahw2.html',
+    sarf2:'https://abdofouly1996.github.io/azhar1/sarf2.html',
+    balagha2:'https://abdofouly1996.github.io/azhar1/balagha2.html',
+    adab2:'https://abdofouly1996.github.io/azhar1/adab2.html',
+    mutalaa2:'https://abdofouly1996.github.io/azhar1/mutalaa2.html',
+    mantiq2:'https://abdofouly1996.github.io/azhar1/mantiq2.html',
+    thaqafa2:'https://abdofouly1996.github.io/azhar1/thaqafa2.html'
   };
   var state={level:'general',system:'secondary',grade:'3',track:'sci'};
   function currentSystem(){return DATA[state.level].systems[state.system];}
