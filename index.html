@@ -56,7 +56,7 @@
     <p>كل الدروس والمذكرات والأسئلة مفتوحة للقراءة والمذاكرة من غير تسجيل ولا دفع. الاشتراك هيتفتح بعد كده، وهنعلن هنا لما يبقى جاهز.</p>
   </section>
 
-  <p class="note">المتاح حاليًا: الفيزياء والكيمياء والأحياء والرياضيات في الثانوية العامة، واللغة العربية في بكالوريا عام، والتفسير في بكالوريا الأزهر. باقي المواد والصفوف تظهر «قريبًا» لحين تجهيزها.</p>
+  <p class="note">المتاح حاليًا: الفيزياء والكيمياء والأحياء والرياضيات في الثانوية العامة، واللغة العربية والتاريخ المصري في بكالوريا عام، وفي بكالوريا الأزهر: أولى ثانوي (١١ مادة) وتانية ثانوي (الفقه الحنفي). باقي المواد والصفوف تظهر «قريبًا» لحين تجهيزها.</p>
 </main>
 
 <script>
@@ -80,12 +80,29 @@
     finance:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v9M9.6 10h4.8M9.6 14h4.8"/>',
     lang2:'<path d="M4 6.5h9M8.5 4.5v2M11 6.5c0 4-3 6.5-6.5 7.5M5.5 9c1 2.6 3 4.2 5.5 5"/><path d="M12.5 20l3.5-8 3.5 8M13.9 17.4h4.2"/>',
     religion:'<path d="M12 3.5v17M7 20.5h10M5.5 8.5c0-2 1.6-3.4 3.6-3.4 1.3 0 2.4.7 2.9 1.8.5-1.1 1.6-1.8 2.9-1.8 2 0 3.6 1.4 3.6 3.4 0 3.4-4.6 5.6-6.5 7-1.9-1.4-6.5-3.6-6.5-7z"/>'
+,
+    book:'<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M8 4.5v15M11 9h5M11 12.5h5"/>',
+    fiqh:'<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M8 4.5v15M11 9h5M11 12.5h5"/>',
+    tafsir:'<path d="M4 5.5c2.6 0 4.6.6 6.2 2.1V19c-1.6-1.5-3.6-2.1-6.2-2.1zM20 5.5c-2.6 0-4.6.6-6.2 2.1V19c1.6-1.5 3.6-2.1 6.2-2.1z"/>',
+    hadith:'<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M8 4.5v15M11 9h5M11 12.5h5"/>',
+    tawhid:'<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>',
+    nahw:'<path d="M4 19.5h16M6.5 19.5V8M11 19.5V5M15.5 19.5v-7M20 19.5V9"/>',
+    sarf:'<path d="M4 12h16M7 8.5h10M7 15.5h10M12 4.5v15"/>',
+    balagha:'<path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8L3.5 9.7l5.9-.9z"/>',
+    adab:'<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M8 4.5v15M11 9h5M11 12.5h5"/>',
+    mutalaa:'<path d="M6 4.5h9a3 3 0 0 1 3 3v12H9a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 12.5h6"/>',
+    mantiq:'<circle cx="8" cy="9" r="2.6"/><circle cx="16" cy="9" r="2.6"/><circle cx="12" cy="17" r="2.6"/><path d="M9.8 11.2l1.2 3.2M14.2 11.2L13 14.4M10.6 9h2.8"/>',
+    thaqafa:'<circle cx="12" cy="12" r="8.5"/><path d="M4 12h16M12 3.5c2.8 3.2 2.8 13.8 0 17M12 3.5c-2.8 3.2-2.8 13.8 0 17"/>',
+    fiqh2:'<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M8 4.5v15M11 9h5M11 12.5h5"/>'
   };
   var COLORS = {
     physics:'#0f766e', chemistry:'#7c3aed', biology:'#15803d', math:'#1d4ed8', arabic:'#b45309',
     english:'#475569', history:'#a16207', geography:'#0e7490', philosophy:'#9333ea', psychology:'#be185d',
     accounting:'#0f766e', business:'#1d4ed8', economics:'#b45309', statistics:'#7c3aed', programming:'#0e7490',
-    finance:'#475569', lang2:'#be185d', religion:'#0f766e'
+    finance:'#475569', lang2:'#be185d', religion:'#0f766e',
+    fiqh:'#0f766e', tafsir:'#15803d', hadith:'#4f46e5', tawhid:'#0e7490', nahw:'#b45309',
+    sarf:'#7c3aed', balagha:'#9333ea', adab:'#a16207', mutalaa:'#0e7490', mantiq:'#1d4ed8',
+    thaqafa:'#be185d', fiqh2:'#115e59', book:'#475569'
   };
 
   function S(k,n,t,avail){ return {k:k,n:n,t:t,avail:!!avail}; }
@@ -109,13 +126,13 @@
           {id:'1',name:'أولى بكالوريا',status:'قريبًا',tracks:[]},
           {id:'2',name:'تانية بكالوريا',status:'متاح جزئيًا',tracks:[
             {id:'med',name:'الطب وعلوم الحياة',hint:'اللغة العربية متاحة. التاريخ المصري وباقي المواد قريبًا.',subjects:[
-              S('physics','الفيزياء','تخصص · اختيار'),S('math','الرياضيات','تخصص · اختيار'),S('arabic','اللغة العربية','أساسي',true),S('english','اللغة الأجنبية الأولى','أساسي'),S('history','التاريخ المصري','أساسي'),S('finance','الثقافة المالية','مش في المجموع')]},
+              S('physics','الفيزياء','تخصص · اختيار'),S('math','الرياضيات','تخصص · اختيار'),S('arabic','اللغة العربية','أساسي',true),S('english','اللغة الأجنبية الأولى','أساسي'),S('history','التاريخ المصري','أساسي',true),S('finance','الثقافة المالية','مش في المجموع')]},
             {id:'eng',name:'الهندسة وعلوم الحاسب',hint:'اللغة العربية متاحة. التاريخ المصري وباقي المواد قريبًا.',subjects:[
-              S('chemistry','الكيمياء','تخصص · اختيار'),S('programming','البرمجة والذكاء الاصطناعي','تخصص · اختيار'),S('arabic','اللغة العربية','أساسي',true),S('english','اللغة الأجنبية الأولى','أساسي'),S('history','التاريخ المصري','أساسي'),S('finance','الثقافة المالية','مش في المجموع')]},
+              S('chemistry','الكيمياء','تخصص · اختيار'),S('programming','البرمجة والذكاء الاصطناعي','تخصص · اختيار'),S('arabic','اللغة العربية','أساسي',true),S('english','اللغة الأجنبية الأولى','أساسي'),S('history','التاريخ المصري','أساسي',true),S('finance','الثقافة المالية','مش في المجموع')]},
             {id:'biz',name:'الأعمال',hint:'اللغة العربية متاحة. التاريخ المصري وباقي المواد قريبًا.',subjects:[
-              S('accounting','المحاسبة','تخصص · اختيار'),S('business','إدارة الأعمال','تخصص · اختيار'),S('arabic','اللغة العربية','أساسي',true),S('english','اللغة الأجنبية الأولى','أساسي'),S('history','التاريخ المصري','أساسي'),S('finance','الثقافة المالية','مش في المجموع')]},
+              S('accounting','المحاسبة','تخصص · اختيار'),S('business','إدارة الأعمال','تخصص · اختيار'),S('arabic','اللغة العربية','أساسي',true),S('english','اللغة الأجنبية الأولى','أساسي'),S('history','التاريخ المصري','أساسي',true),S('finance','الثقافة المالية','مش في المجموع')]},
             {id:'art',name:'الآداب والفنون',hint:'اللغة العربية متاحة. التاريخ المصري وباقي المواد قريبًا.',subjects:[
-              S('psychology','علم النفس','تخصص · اختيار'),S('lang2','اللغة الأجنبية الثانية','تخصص · اختيار'),S('arabic','اللغة العربية','أساسي',true),S('english','اللغة الأجنبية الأولى','أساسي'),S('history','التاريخ المصري','أساسي'),S('finance','الثقافة المالية','مش في المجموع')]}
+              S('psychology','علم النفس','تخصص · اختيار'),S('lang2','اللغة الأجنبية الثانية','تخصص · اختيار'),S('arabic','اللغة العربية','أساسي',true),S('english','اللغة الأجنبية الأولى','أساسي'),S('history','التاريخ المصري','أساسي',true),S('finance','الثقافة المالية','مش في المجموع')]}
           ]},
           {id:'3',name:'تالتة بكالوريا',status:'قريبًا',tracks:[
             {id:'med',name:'الطب وعلوم الحياة',hint:'مواد الصف قريبًا.',subjects:[S('biology','الأحياء','مستوى متقدم'),S('chemistry','الكيمياء','مستوى متقدم'),S('arabic','اللغة العربية','أساسي'),S('english','اللغة الأجنبية الأولى','أساسي')]},
@@ -134,10 +151,35 @@
           {id:'2',name:'تانية ثانوي',status:'قريبًا',tracks:[]},
           {id:'3',name:'تالتة ثانوي',status:'قريبًا',tracks:[]}]},
         bac:{name:'البكالوريا',defaultGrade:'1',grades:[
-          {id:'1',name:'أولى بكالوريا',status:'متاح جزئيًا',tracks:[
-            {id:'tafseer',name:'التفسير',hint:'التفسير متاح، وباقي المواد قريبًا.',subjects:[S('religion','التفسير','أولى بكالوريا · أزهر',true)]}]},
-          {id:'2',name:'تانية بكالوريا',status:'قريبًا',tracks:[]},
-          {id:'3',name:'تالتة بكالوريا',status:'قريبًا',tracks:[]}]}
+          {id:'1',name:'أولى ثانوي',status:'متاح',tracks:[
+            {id:'sharia',name:'المواد الشرعية والعربية',hint:'١١ مادة متاحة، ٢٩٦ درسًا بالشرح والصوت والأسئلة.',subjects:[
+              S('fiqh','الفقه','أولى ثانوي أزهر · ٥٦ درس',true),
+              S('tafsir','التفسير وعلوم القرآن','أولى ثانوي أزهر · ٢٥ درس',true),
+              S('hadith','الحديث وعلومه','أولى ثانوي أزهر · ٢٥ درس',true),
+              S('tawhid','التوحيد','أولى ثانوي أزهر · ٢٧ درس',true),
+              S('nahw','النحو','أولى ثانوي أزهر · ٢٨ درس',true),
+              S('sarf','الصرف','أولى ثانوي أزهر · ٢١ درس',true),
+              S('balagha','البلاغة','أولى ثانوي أزهر · ١٦ درس',true),
+              S('adab','الأدب والنصوص','أولى ثانوي أزهر · ٢٤ درس',true),
+              S('mutalaa','المطالعة والإنشاء','أولى ثانوي أزهر · ١٩ درس',true),
+              S('mantiq','المنطق','أولى ثانوي أزهر · ١٨ درس',true),
+              S('thaqafa','الثقافة الإسلامية','أولى ثانوي أزهر · ٣٦ درس',true)
+            ]}]},
+          {id:'2',name:'تانية ثانوي',status:'متاح جزئيًا',tracks:[
+            {id:'hanafi',name:'الفقه الحنفي',hint:'الفقه الحنفي متاح (٤٨ درسًا)، وباقي مواد الصف تظهر «قريبًا» لحين تجهيزها.',subjects:[
+              S('fiqh2','الفقه الحنفي','تانية ثانوي أزهر · ٤٨ درس',true),
+              S('tafsir','التفسير وعلوم القرآن','تانية ثانوي أزهر'),
+              S('hadith','الحديث وعلومه','تانية ثانوي أزهر'),
+              S('tawhid','التوحيد','تانية ثانوي أزهر'),
+              S('nahw','النحو (شرح ابن عقيل)','تانية ثانوي أزهر'),
+              S('sarf','الصرف','تانية ثانوي أزهر'),
+              S('balagha','البلاغة','تانية ثانوي أزهر'),
+              S('adab','الأدب والنصوص','تانية ثانوي أزهر'),
+              S('mutalaa','المطالعة والإنشاء','تانية ثانوي أزهر'),
+              S('mantiq','المنطق','تانية ثانوي أزهر'),
+              S('thaqafa','الثقافة الإسلامية','تانية ثانوي أزهر')
+            ]}]},
+          {id:'3',name:'تالتة ثانوي',status:'قريبًا',tracks:[]}]}
       }
     }
   };
@@ -147,7 +189,19 @@
     biology:'https://abdofouly1996.github.io/bio-sec3/',
     math:'https://abdofouly1996.github.io/math-sec3/',
     arabic:'https://abdofouly1996.github.io/bac-ar2/',
-    religion:'https://abdofouly1996.github.io/azhar1/'
+    history:'https://abdofouly1996.github.io/bac-hist2/',
+    fiqh:'https://abdofouly1996.github.io/azhar1/fiqh.html',
+    tafsir:'https://abdofouly1996.github.io/azhar1/tafsir.html',
+    hadith:'https://abdofouly1996.github.io/azhar1/hadith.html',
+    tawhid:'https://abdofouly1996.github.io/azhar1/tawhid.html',
+    nahw:'https://abdofouly1996.github.io/azhar1/nahw.html',
+    sarf:'https://abdofouly1996.github.io/azhar1/sarf.html',
+    balagha:'https://abdofouly1996.github.io/azhar1/balagha.html',
+    adab:'https://abdofouly1996.github.io/azhar1/adab.html',
+    mutalaa:'https://abdofouly1996.github.io/azhar1/mutalaa.html',
+    mantiq:'https://abdofouly1996.github.io/azhar1/mantiq.html',
+    thaqafa:'https://abdofouly1996.github.io/azhar1/thaqafa.html',
+    fiqh2:'https://abdofouly1996.github.io/azhar1/fiqh2.html'
   };
   var state={level:'general',system:'secondary',grade:'3',track:'sci'};
   function currentSystem(){return DATA[state.level].systems[state.system];}
